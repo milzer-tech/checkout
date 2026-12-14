@@ -7,8 +7,8 @@ namespace Nezasa\Checkout\Dtos\View;
 use Nezasa\Checkout\Dtos\BaseDto;
 
 /**
- * The colours the checkout shows its buttons, links and stepper in. The shades follow Tailwind's numbering,
- * so 500 is the brand colour itself, lower shades are lighter and higher shades are darker.
+ * The colours the checkout shows its buttons, links, stepper and payment choices in. The shades follow
+ * Tailwind's numbering, so 500 is the brand colour itself, lower shades are lighter and higher shades are darker.
  */
 class BrandPalette extends BaseDto
 {
@@ -20,14 +20,16 @@ class BrandPalette extends BaseDto
     /**
      * @param  array<int, string>  $shades  The colours by shade, as #rrggbb.
      * @param  string  $contrast  The text colour on the 500 shade.
+     * @param  string  $accent  The colour of the payment choices and the support links, as #rrggbb.
      */
     public function __construct(
         public array $shades,
         public string $contrast,
+        public string $accent,
     ) {}
 
     /**
-     * Get the colours the checkout has without a brand colour: Tailwind's blue.
+     * Get the colours the checkout has without a brand colour: Tailwind's blue, and Nezasa's blue as the accent.
      */
     public static function default(): self
     {
@@ -42,6 +44,7 @@ class BrandPalette extends BaseDto
                 800 => '#1e40af',
             ],
             contrast: '#ffffff',
+            accent: '#2681ff',
         );
     }
 
@@ -72,6 +75,7 @@ class BrandPalette extends BaseDto
             ],
             // White text, unless its contrast is below 3:1, the WCAG minimum for buttons and large text.
             contrast: 1.05 / (self::luminance($rgb) + 0.05) >= 3 ? '#ffffff' : self::DARK_TEXT,
+            accent: $hex,
         );
     }
 
@@ -103,6 +107,11 @@ class BrandPalette extends BaseDto
         }
 
         $variables['--checkout-brand-contrast'] = $this->contrast;
+
+        // The accent at full, 8% (hex 14) and 20% (hex 33) opacity, like the views' "#2681FF14" and "#2681FF33".
+        $variables['--checkout-brand-accent'] = $this->accent;
+        $variables['--checkout-brand-accent-8'] = $this->accent.'14';
+        $variables['--checkout-brand-accent-20'] = $this->accent.'33';
 
         return $variables;
     }

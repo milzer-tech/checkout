@@ -85,18 +85,18 @@
                         >
 
                         <div class="flex h-16 items-center justify-between rounded-xl border bg-white px-4 shadow-sm
-                                border-gray-200 hover:border-[#2681FF]
-                                peer-checked:border-[#2681FF] peer-checked:ring-2 peer-checked:ring-[#2681FF]/20">
+                                border-gray-200 brand-hover-border-accent
+                                brand-peer-checked-border-accent peer-checked:ring-2 brand-peer-checked-ring-accent-20">
 
                             <div class="flex items-center gap-3">
 
                                 <!-- Custom radio (outer circle + inner white ring + blue center) -->
                                 <span class="relative flex h-6 w-6 items-center justify-center rounded-full border border-gray-400
-                                         peer-checked:border-[#2681FF]">
+                                         brand-peer-checked-border-accent">
                                 <!-- inner white ring -->
                                 <span class="flex h-4 w-4 items-center justify-center rounded-full bg-white">
                                     <!-- blue center -->
-                                    <span class="dot h-2.5 w-2.5 rounded-full bg-[#2681FF] opacity-0"></span>
+                                    <span class="dot h-2.5 w-2.5 rounded-full brand-bg-accent opacity-0"></span>
                                 </span>
                             </span>
 

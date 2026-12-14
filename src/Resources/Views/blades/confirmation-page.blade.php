@@ -276,7 +276,7 @@
 
                                 @if($output->bookingStatusEnum->isPartialFailure())
                     {{-- Services without confirmation (Figma) --}}
-                    <div class="mt-6 p-6 border border-[#2681FF] rounded-xl bg-white shadow-sm">
+                    <div class="mt-6 p-6 border brand-border-accent rounded-xl bg-white shadow-sm">
                         <h3 class="text-lg font-semibold text-gray-900">
                             {{trans('checkout::page.booking_confirmation.services_without_confirmation')}}
                         </h3>
@@ -438,7 +438,7 @@
                         <div class="mt-6 h-px bg-gray-200"></div>
 
                         <x-checkout::contact-support-link
-                            class="mt-5 inline-flex items-center gap-2 text-[#2681FF] font-medium text-sm hover:underline cursor-pointer"
+                            class="mt-5 inline-flex items-center gap-2 brand-text-accent font-medium text-sm hover:underline cursor-pointer"
                         >
                             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -901,7 +901,7 @@
         </div>
 
 
-        <div class="my-8 rounded-lg border bg-[#2681FF14] border-[#2681FF14]">
+        <div class="my-8 rounded-lg border brand-bg-accent-8 brand-border-accent-8">
             <div class="px-6 py-6 md:px-10 md:py-8 flex items-center justify-between gap-6 flex-wrap">
                 <div class="grid grid-cols-[auto,1fr] gap-x-4 gap-y-2 items-start">
                     <svg class="w-7 h-7 text-gray-700" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -922,8 +922,8 @@
 
                 <x-checkout::contact-support-link
                     class="inline-flex items-center justify-center rounded-xl border px-6 py-3 md:px-8 md:py-3 font-medium
-                 bg-[#2681FF14] text-[#2681FF] border-[#2681FF]
-                 hover:bg-[#2681FF14] focus:outline-none focus:ring-2 focus:ring-[#2681FF33] focus:ring-offset-2 cursor-pointer">
+                 brand-bg-accent-8 brand-text-accent brand-border-accent
+                 brand-hover-bg-accent-8 focus:outline-none focus:ring-2 brand-focus-ring-accent-20 focus:ring-offset-2 cursor-pointer">
                     {{ trans('checkout::page.trip_details.contact_support') }}
                 </x-checkout::contact-support-link>
             </div>

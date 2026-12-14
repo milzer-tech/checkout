@@ -33,6 +33,7 @@ it('shows the checkout in the default blue when the theme is disabled', function
     $this->get(route('traveler-details', brandThemeQueryParams()))
         ->assertOk()
         ->assertSee('--checkout-brand-500: #3b82f6;', false)
+        ->assertSee('--checkout-brand-accent: #2681ff;', false)
         ->assertSee('--checkout-brand-contrast: #ffffff;', false)
         ->assertSee('brand-bg-500 brand-hover-bg-600 brand-text-contrast', false);
 
@@ -46,8 +47,11 @@ it('shows the checkout in the brand colour of the TripBuilder when the theme is 
         ->assertOk()
         ->assertSee('--checkout-brand-500: #2628dd;', false)
         ->assertSee('--checkout-brand-600: #2022bc;', false)
+        ->assertSee('--checkout-brand-accent: #2628dd;', false)
         ->assertSee('--checkout-brand-contrast: #ffffff;', false)
-        ->assertDontSee('#3b82f6', false);
+        ->assertDontSee('#3b82f6', false)
+        ->assertDontSee('#2681ff', false)
+        ->assertDontSee('#2681FF', false);
 
     MockClient::getGlobal()?->assertSent(GetThemeSettingsRequest::class);
 });

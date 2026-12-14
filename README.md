@@ -69,7 +69,7 @@ CHECKOUT_NEZASA_PASSWORD="password"
 ```
 
 ### Brand colour from TripBuilder
-By default, the buttons, links and stepper of the checkout are blue. Enable the theme to show them in the client's brand colour from TripBuilder:
+By default, the buttons, links, stepper and payment choices of the checkout are blue. Enable the theme to show them in the client's brand colour from TripBuilder:
 
 ```bash
 CHECKOUT_NEZASA_THEME_ENABLED=true

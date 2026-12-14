@@ -12,6 +12,9 @@ it('has the blue the checkout showed before by default', function (): void {
         '--checkout-brand-700' => '#1d4ed8',
         '--checkout-brand-800' => '#1e40af',
         '--checkout-brand-contrast' => '#ffffff',
+        '--checkout-brand-accent' => '#2681ff',
+        '--checkout-brand-accent-8' => '#2681ff14',
+        '--checkout-brand-accent-20' => '#2681ff33',
     ]);
 });
 
@@ -25,6 +28,9 @@ it('makes lighter and darker shades of the brand colour', function (): void {
         '--checkout-brand-700' => '#1b1c9b',
         '--checkout-brand-800' => '#15167a',
         '--checkout-brand-contrast' => '#ffffff',
+        '--checkout-brand-accent' => '#2628dd',
+        '--checkout-brand-accent-8' => '#2628dd14',
+        '--checkout-brand-accent-20' => '#2628dd33',
     ]);
 });
 

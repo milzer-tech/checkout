@@ -12,7 +12,7 @@
             </p>
 
             <x-checkout::contact-support-link
-                class="mt-5 inline-flex items-center gap-2 text-[#2681FF] font-medium text-sm hover:underline cursor-pointer"
+                class="mt-5 inline-flex items-center gap-2 brand-text-accent font-medium text-sm hover:underline cursor-pointer"
             >
                 {{ trans('checkout::page.trip_details.contact_support') }}
             </x-checkout::contact-support-link>
