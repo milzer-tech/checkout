@@ -112,7 +112,7 @@
                 </div>
 
                 <!-- Right: CTA (vertically centered to the left block) -->
-                <button class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-xl">
+                <button class="brand-bg-500 brand-hover-bg-600 brand-text-contrast px-6 py-3 rounded-xl">
                     <a href="{{config('checkout.nezasa.base_url')}}/itineraries/{{$this->itineraryId}}/travel-summary">
                         {{trans('checkout::page.trip_details.view_full_itinerary')}}
                     </a>
@@ -253,7 +253,7 @@
                     <!-- Print link -->
                     <button
                         type="button"
-                        class="py-4 inline-flex items-center gap-2 text-blue-600 hover:text-blue-700 hover:underline w-full text-left"
+                        class="py-4 inline-flex items-center gap-2 brand-text-600 brand-hover-text-700 hover:underline w-full text-left"
                     >
 
 
@@ -623,7 +623,7 @@
 
                             <button
                                 type="button"
-                                class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-xl w-full">
+                                class="brand-bg-500 brand-hover-bg-600 brand-text-contrast px-6 py-3 rounded-xl w-full">
                                 {{ trans('checkout::page.booking_confirmation.go_back_to_planner') }}
                             </button>
                             </a>
@@ -685,7 +685,7 @@
                 {{-- Booking details collapsible section --}}
                 <div class="mb-5 mt-6">
                     <button wire:click="$toggle('isExpanded')"
-                            class="text-blue-600 font-medium text-sm hover:underline focus:outline-none bg-transparent px-2 py-1 rounded transition flex items-center gap-1.5">
+                            class="brand-text-600 font-medium text-sm hover:underline focus:outline-none bg-transparent px-2 py-1 rounded transition flex items-center gap-1.5">
                         <span>{{trans('checkout::page.trip_details.booking_details')}}</span>
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"
                              xmlns="http://www.w3.org/2000/svg">
@@ -887,7 +887,7 @@
                     </div>
 
                     <button
-                        class="invisible w-full flex items-center gap-2 pt-4 text-blue-500 hover:bg-blue-50 hover:text-blue-600">
+                        class="invisible w-full flex items-center gap-2 pt-4 brand-text-500 brand-hover-bg-50 brand-hover-text-600">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                   d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>

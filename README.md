@@ -68,6 +68,18 @@ CHECKOUT_NEZASA_USERNAME="username"
 CHECKOUT_NEZASA_PASSWORD="password"
 ```
 
+### Brand colour from TripBuilder
+By default, the buttons, links and stepper of the checkout are blue. Enable the theme to show them in the client's brand colour from TripBuilder:
+
+```bash
+CHECKOUT_NEZASA_THEME_ENABLED=true
+```
+
+- The colour is `theme.colors.primary` of the theme settings of the client's IBE. The IBE's URL is `CHECKOUT_NEZASA_BASE_URL` with `-ibe` added to its subdomain, so for `https://gowayb2c.tripbuilder.app` the colour is read from `https://gowayb2c-ibe.tripbuilder.app/theming-service/v1/theme-settings`. This endpoint needs no authentication.
+- The hover, light and dark shades are derived from that colour, and the text on the buttons is white, or dark when white would be too light to read.
+- The colour is cached for an hour, so a new brand colour shows within an hour. When the theme cannot be read, the checkout shows the default blue and asks the IBE again after 5 minutes.
+- The colours are set in the checkout's layout, so they need no rebuild of the application's assets.
+
 ### Customer data ownership
 A checkout is bound to the browser that uses it, as checkout users are not authenticated and anyone may hold the checkout link.
 

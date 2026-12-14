@@ -4,8 +4,8 @@
         <div
             class="flex flex-col items-center relative z-10 w-full cursor-pointer"
         >
-            <div class="absolute top-3 left-0 w-full h-0.5 {{ $this->isActive('traveler-details') || $this->isCompleted(1) ? 'bg-blue-500' : 'bg-gray-200 dark:bg-gray-700' }}"></div>
-            <div class="flex items-center justify-center w-6 h-6 rounded-full text-xs relative z-20 {{ $this->isActive('trip.details') ? 'bg-blue-500 text-white shadow-[0px_0px_0px_4px] shadow-blue-300' : ($this->isCompleted(1) ? 'bg-blue-500 text-white' : 'bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-300') }}">
+            <div class="absolute top-3 left-0 w-full h-0.5 {{ $this->isActive('traveler-details') || $this->isCompleted(1) ? 'brand-bg-500' : 'bg-gray-200 dark:bg-gray-700' }}"></div>
+            <div class="flex items-center justify-center w-6 h-6 rounded-full text-xs relative z-20 {{ $this->isActive('trip.details') ? 'brand-bg-500 brand-text-contrast brand-halo-300' : ($this->isCompleted(1) ? 'brand-bg-500 brand-text-contrast' : 'bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-300') }}">
                 @if($this->isCompleted(1))
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
@@ -23,8 +23,8 @@
         <div
             class="flex flex-col items-center relative z-10 w-full cursor-pointer"
         >
-            <div class="absolute top-3 left-0 w-full h-0.5 {{ $this->isActive('payment') || $this->isCompleted(2) ? 'bg-blue-500' : 'bg-gray-200 dark:bg-gray-700' }}"></div>
-            <div class="flex items-center justify-center w-6 h-6 rounded-full text-xs relative z-20 {{ $this->isActive('payment') ? 'bg-blue-500 text-white shadow-[0px_0px_0px_4px] shadow-blue-300' : ($this->isCompleted(2) ? 'bg-blue-500 text-white' : 'bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-300') }}">
+            <div class="absolute top-3 left-0 w-full h-0.5 {{ $this->isActive('payment') || $this->isCompleted(2) ? 'brand-bg-500' : 'bg-gray-200 dark:bg-gray-700' }}"></div>
+            <div class="flex items-center justify-center w-6 h-6 rounded-full text-xs relative z-20 {{ $this->isActive('payment') ? 'brand-bg-500 brand-text-contrast brand-halo-300' : ($this->isCompleted(2) ? 'brand-bg-500 brand-text-contrast' : 'bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-300') }}">
                 @if($this->isCompleted(2))
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
@@ -42,8 +42,8 @@
         <div
             class="flex flex-col items-center relative z-10 w-full cursor-pointer"
         >
-            <div class="absolute top-3 left-0 w-full h-0.5 {{ $this->isActive('confirmation') || $this->isCompleted(3) ? 'bg-blue-500' : 'bg-gray-200 dark:bg-gray-700' }}"></div>
-            <div class="flex items-center justify-center w-6 h-6 rounded-full text-xs relative z-20 {{ $this->isActive('confirmation') ? 'bg-blue-500 text-white shadow-[0px_0px_0px_4px] shadow-blue-300' : ($this->isCompleted(3) ? 'bg-blue-500 text-white' : 'bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-300') }}">
+            <div class="absolute top-3 left-0 w-full h-0.5 {{ $this->isActive('confirmation') || $this->isCompleted(3) ? 'brand-bg-500' : 'bg-gray-200 dark:bg-gray-700' }}"></div>
+            <div class="flex items-center justify-center w-6 h-6 rounded-full text-xs relative z-20 {{ $this->isActive('confirmation') ? 'brand-bg-500 brand-text-contrast brand-halo-300' : ($this->isCompleted(3) ? 'brand-bg-500 brand-text-contrast' : 'bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-300') }}">
                 @if($this->isCompleted(3))
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>

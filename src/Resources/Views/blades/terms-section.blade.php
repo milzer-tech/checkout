@@ -19,9 +19,9 @@
             <!-- Text -->
             <div class="text-sm leading-relaxed text-sm text-gray-600
 
-        [&_a]:text-blue-600
+        brand-links-600
         [&_a]:underline
-        [&_a:hover]:text-blue-700">
+        brand-links-hover-700">
 
                 @if(strlen(strip_tags($term->text)) > config()->integer('checkout.term_limit'))
                     {{str(strip_tags($term->text))->limit(config()->integer('checkout.term_limit')) }}
@@ -29,7 +29,7 @@
                     <button
                         type="button"
                         wire:click="openTermsModal({{ $index }})"
-                        class="text-blue-600 font-medium hover:underline inline"
+                        class="brand-text-600 font-medium hover:underline inline"
                     >
                         {{trans('checkout::page.trip_details.learn_more')}}
 
@@ -52,13 +52,13 @@
                             type="checkbox"
                             wire:model="acceptedTerms.{{ $term->getKey() }}"
                             wire:change="toggleBox('acceptedTerms.{{ $term->getKey() }}', $event.target.checked)"
-                            class="h-5 w-5 text-blue-600 border-gray-300 rounded">
+                            class="h-5 w-5 brand-text-600 border-gray-300 rounded">
 
                         <span class="text-sm inline text-sm text-gray-600
 
-        [&_a]:text-blue-600
+        brand-links-600
         [&_a]:underline
-        [&_a:hover]:text-blue-700">
+        brand-links-hover-700">
                             @if($term->checkboxText)
                                 {!! $term->checkboxText !!}
                             @else
@@ -90,9 +90,9 @@
                 <!-- Text -->
                 <div class="text-sm leading-relaxed text-sm text-gray-600
 
-        [&_a]:text-blue-600
+        brand-links-600
         [&_a]:underline
-        [&_a:hover]:text-blue-700">
+        brand-links-hover-700">
 
                     {!! $insuranceTerms->text  !!}
 
@@ -100,9 +100,9 @@
                 @foreach($insuranceTerms->conditions as $condition)
                     <div class="text-sm leading-relaxed text-sm text-gray-600
 
-        [&_a]:text-blue-600
+        brand-links-600
         [&_a]:underline
-        [&_a:hover]:text-blue-700">
+        brand-links-hover-700">
                         {!! $condition !!}
                     </div>
                 @endforeach
@@ -118,13 +118,13 @@
                                 type="checkbox"
                                 wire:model="acceptedInsurance.{{ $insuranceTerms->getKey() }}"
 
-                                class="h-5 w-5 text-blue-600 border-gray-300 rounded">
+                                class="h-5 w-5 brand-text-600 border-gray-300 rounded">
 
                             <span class="text-sm inline text-sm text-gray-600
 
-           [&_a]:text-blue-600
+           brand-links-600
         [&_a]:underline
-        [&_a:hover]:text-blue-700">
+        brand-links-hover-700">
 
                                     {!! $insuranceTerms->checkboxText !!}
 
@@ -148,9 +148,9 @@
 
             @if(filled($euPrrl->intro))
                 <div class="text-sm leading-relaxed text-gray-600
-                    [&_a]:text-blue-600
+                    brand-links-600
                     [&_a]:underline
-                    [&_a:hover]:text-blue-700">
+                    brand-links-hover-700">
                     {!! $euPrrl->intro !!}
                 </div>
             @endif
@@ -162,7 +162,7 @@
                             href="{{ $link->url }}"
                             target="_blank"
                             rel="noopener noreferrer"
-                            class="block text-sm text-blue-600 underline hover:text-blue-700"
+                            class="block text-sm brand-text-600 underline brand-hover-text-700"
                         >
                             {{ $link->linkText }}
                         </a>
@@ -179,12 +179,12 @@
                         type="checkbox"
                         wire:model="acceptedEuPrrlTerms"
                         wire:change="toggleEuPrrlTerms($event.target.checked)"
-                        class="h-5 w-5 text-blue-600 border-gray-300 rounded">
+                        class="h-5 w-5 brand-text-600 border-gray-300 rounded">
 
                     <span class="text-sm inline text-gray-600
-                        [&_a]:text-blue-600
+                        brand-links-600
                         [&_a]:underline
-                        [&_a:hover]:text-blue-700">
+                        brand-links-hover-700">
                         @if(filled($euPrrl->checkboxText))
                             {!! $euPrrl->checkboxText !!}
                         @else
@@ -213,7 +213,7 @@
             <div></div>
             <button type="button"
                     wire:click="next"
-                    class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-md">
+                    class="brand-bg-500 brand-hover-bg-600 brand-text-contrast px-6 py-2 rounded-md">
                 {{trans('checkout::page.trip_details.next')}}
             </button>
         </div>
@@ -259,9 +259,9 @@
         text-sm text-gray-700 leading-relaxed space-y-4
         max-h-[70vh]
 
-        [&_a]:text-blue-600
+        brand-links-600
         [&_a]:underline
-        [&_a:hover]:text-blue-700
+        brand-links-hover-700
     "
                     >
                         {!! $modalTerm->text !!}

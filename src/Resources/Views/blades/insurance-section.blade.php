@@ -196,7 +196,7 @@
             <div class="flex justify-between items-center">
                 <div></div>
                 <button type="button" wire:click="next"
-                        class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-md">
+                        class="brand-bg-500 brand-hover-bg-600 brand-text-contrast px-6 py-2 rounded-md">
                     {{ trans('checkout::page.trip_details.next') }}
                 </button>
             </div>
@@ -211,7 +211,7 @@
     <div class="relative" x-data="{ openInsuranceInfoOfferId: null }" @insurance-load-offers.window="$wire.call('loadOffer')">
         <div wire:loading.flex wire:target="listen,loadOffer"
              class="absolute inset-0 z-10 items-center justify-center gap-3 rounded-xl bg-white/80 backdrop-blur-sm text-gray-700">
-            <svg class="h-5 w-5 animate-spin text-blue-600" xmlns="http://www.w3.org/2000/svg" fill="none"
+            <svg class="h-5 w-5 animate-spin brand-text-600" xmlns="http://www.w3.org/2000/svg" fill="none"
                  viewBox="0 0 24 24" aria-hidden="true">
                 <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/>
                 <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"/>
@@ -237,7 +237,7 @@
 
                 <label class="relative border rounded-xl p-4 cursor-pointer hover:shadow-sm w-full block
                  {{ $selectedOfferId == $offer->id
-        ? 'border-blue-500 ring-1 ring-blue-500'
+        ? 'brand-border-500 ring-1 brand-ring-500'
         : 'border-gray-200' }}
                 ">
                     @if($insuranceProviderLogo)
@@ -251,7 +251,7 @@
 
                     <div class="flex items-start gap-3">
                         <input type="radio"
-                               class="h-4 w-4 mt-1 text-blue-600 shrink-0"
+                               class="h-4 w-4 mt-1 brand-text-600 shrink-0"
                                name="INSURANCE_GROUP"
                                value="{{ $offer->id ?? $loop->index }}"
                                wire:click="updateSelectedOfferId('{{$offer->id}}')"
@@ -285,7 +285,7 @@
                         <div class="relative mt-3 inline-flex" wire:ignore>
                             <button
                                 type="button"
-                                class="rounded-full border border-blue-200 px-3 py-1 text-sm font-medium text-blue-700 hover:bg-blue-50"
+                                class="rounded-full border brand-border-200 px-3 py-1 text-sm font-medium brand-text-700 brand-hover-bg-50"
                                 x-on:click.prevent.stop="openInsuranceInfoOfferId = openInsuranceInfoOfferId === @js($offer->id) ? null : @js($offer->id)"
                                 x-on:keydown.escape.window="openInsuranceInfoOfferId = null"
                                 aria-haspopup="dialog"
@@ -313,7 +313,7 @@
                                                 href="{{ data_get($documentLink, 'url') }}"
                                                 target="_blank"
                                                 rel="noopener noreferrer"
-                                                class="text-blue-600 underline hover:text-blue-700"
+                                                class="brand-text-600 underline brand-hover-text-700"
                                                 x-on:click.stop
                                             >
                                                 {{ data_get($documentLink, 'label') ?: data_get($documentLink, 'url') }}
@@ -339,7 +339,7 @@
                                             href="{{ $documentUrl }}"
                                             target="_blank"
                                             rel="noopener noreferrer"
-                                            class="text-blue-600 underline hover:text-blue-700"
+                                            class="brand-text-600 underline brand-hover-text-700"
                                             onclick="event.stopPropagation()"
                                         >
                                             {{ $documentLabel }}
@@ -402,7 +402,7 @@
             <label class="border border-gray-200 rounded-xl p-4 cursor-pointer hover:shadow-sm w-full block">
                 <div class="flex items-start gap-3">
                     <input type="radio"
-                           class="h-4 w-4 mt-1 text-blue-600 shrink-0"
+                           class="h-4 w-4 mt-1 brand-text-600 shrink-0"
                            name="INSURANCE_GROUP"
                            value="VALUE_NO_INSURANCE"
                            wire:click="updateSelectedOfferId(null)"
@@ -435,7 +435,7 @@
                         <div class="flex justify-between items-center">
                             <div></div>
                             <button type="button" wire:click="next"
-                                    class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-md">
+                                    class="brand-bg-500 brand-hover-bg-600 brand-text-contrast px-6 py-2 rounded-md">
                                 {{ trans('checkout::page.trip_details.next') }}
                             </button>
                         </div>

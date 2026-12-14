@@ -64,7 +64,7 @@
         <div class="space-y-3
             [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:space-y-1
             [&_ol]:list-decimal [&_ol]:pl-5 [&_ol]:space-y-1
-            [&_a]:text-blue-600 [&_a]:underline [&_a]:hover:text-blue-800">
+            brand-links-600 [&_a]:underline brand-hover-links-800">
             {!!  str($regulatoryInformation->paymentExplainer)->markdown() !!}
         </div>
 
@@ -121,9 +121,9 @@
             <div class="space-y-3">
                 @if(filled($regulatoryInformation->onRequest->remarks))
                     <div class="text-sm leading-relaxed text-gray-600
-                        [&_a]:text-blue-600
+                        brand-links-600
                         [&_a]:underline
-                        [&_a:hover]:text-blue-700">
+                        brand-links-hover-700">
                         {!! $regulatoryInformation->onRequest->remarks !!}
                     </div>
                 @endif
@@ -137,12 +137,12 @@
                             type="checkbox"
                             @checked($acceptedOnRequestTerms)
                             wire:change="toggleOnRequestTerms($event.target.checked)"
-                            class="h-5 w-5 text-blue-600 border-gray-300 rounded">
+                            class="h-5 w-5 brand-text-600 border-gray-300 rounded">
 
                         <span class="text-sm inline text-gray-600
-                            [&_a]:text-blue-600
+                            brand-links-600
                             [&_a]:underline
-                            [&_a:hover]:text-blue-700">
+                            brand-links-hover-700">
                             {!! $regulatoryInformation->onRequest->confirmationText !!}
                         </span>
                     </label>

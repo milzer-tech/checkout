@@ -25,7 +25,7 @@
                                     {{trans('checkout::page.payment.not_available_service')}}
                                 </p>
                                 <a href="{{ route('traveler-details', $this->getParams()->toArray()) }}"
-                                    class="mt-8 px-5 py-2 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 transition">
+                                    class="mt-8 px-5 py-2 brand-bg-600 brand-text-contrast font-medium rounded-lg brand-hover-bg-700 transition">
                                     {{trans('checkout::page.trip_details.back')}}
                                 </a>
                             </div>
