@@ -1,0 +1,26 @@
+{
+    "statusCode": 200,
+    "headers": {
+        "Content-Type": "application\/json"
+    },
+    "data": {
+        "theme": {
+            "colors": {
+                "primary": "#2628DD",
+                "disabled": "#A8A9F1"
+            },
+            "radius": {
+                "xs": "10px",
+                "s": "10px",
+                "m": "10px",
+                "l": "10px"
+            },
+            "fontFamily": {
+                "base": "Mulish, sans-serif",
+                "header": "Mulish, sans-serif",
+                "heading": "Mulish, sans-serif"
+            },
+            "importFontUrl": "https:\/\/fonts.googleapis.com\/css2?family=Mulish"
+        }
+    }
+}

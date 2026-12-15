@@ -24,6 +24,17 @@ return [
         'base_url' => trim(env('CHECKOUT_NEZASA_BASE_URL', 'https://api.tripbuilder.app')),
         'username' => env('CHECKOUT_NEZASA_USERNAME', 'must_be_set_in_env'),
         'password' => env('CHECKOUT_NEZASA_PASSWORD', 'must_be_set_in_env'),
+
+        /**
+         * Show the checkout in the brand colour of the client's TripBuilder, which is "theme.colors.primary"
+         * of the IBE's theme settings. The IBE is the base URL with "-ibe" added to its subdomain, so for
+         * https://gowayb2c.tripbuilder.app the colour is read from
+         * https://gowayb2c-ibe.tripbuilder.app/theming-service/v1/theme-settings and cached for an hour.
+         * When it is disabled, or the colour cannot be read, the checkout keeps its own colours.
+         */
+        'theme' => [
+            'enabled' => (bool) env('CHECKOUT_NEZASA_THEME_ENABLED', false),
+        ],
     ],
 
     /**

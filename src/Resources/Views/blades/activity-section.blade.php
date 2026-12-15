@@ -104,7 +104,7 @@
                         @endif
                         <button type="button"
                                 wire:click="previousActivity('{{$componentIndex}}')"
-                                class="inline-flex items-center px-5 py-2 rounded-lg border border-gray-200 bg-white text-blue-600 hover:bg-gray-50 shadow-sm {{ isset($previousLabel) ? '' : 'invisible' }}">
+                                class="inline-flex items-center px-5 py-2 rounded-lg border border-gray-200 bg-white text-blue-600 brand-text-600 hover:bg-gray-50 shadow-sm {{ isset($previousLabel) ? '' : 'invisible' }}">
                             <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" stroke-width="2"
                                  viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path>
@@ -121,7 +121,7 @@
                         @endif
                         <button type="button"
                                 wire:click="nextActivity('{{$componentIndex}}')"
-                                class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-md">
+                                class="bg-blue-500 hover:bg-blue-600 text-white brand-bg-500 brand-hover-bg-600 brand-text-contrast px-6 py-2 rounded-md">
                             {{$label}}
                         </button>
                     </div>

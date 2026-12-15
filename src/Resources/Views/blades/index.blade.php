@@ -122,7 +122,7 @@
                     <div
                         @class([
                             'inline-flex items-center gap-2 px-8 py-3 rounded-md text-white',
-                            'bg-blue-500 hover:bg-blue-600' => ! $checkingAvailability,
+                            'bg-blue-500 hover:bg-blue-600 brand-bg-500 brand-hover-bg-600 brand-text-contrast' => ! $checkingAvailability,
                             'bg-gray-300 hover:bg-gray-500 pointer-events-none' => $checkingAvailability,
                         ])
                     >

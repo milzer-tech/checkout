@@ -12,7 +12,7 @@
             </p>
 
             <x-checkout::contact-support-link
-                class="mt-5 inline-flex items-center gap-2 text-[#2681FF] font-medium text-sm hover:underline cursor-pointer"
+                class="mt-5 inline-flex items-center gap-2 text-[#2681FF] brand-text-accent font-medium text-sm hover:underline cursor-pointer"
             >
                 {{ trans('checkout::page.trip_details.contact_support') }}
             </x-checkout::contact-support-link>
@@ -20,7 +20,7 @@
 
         <div class="flex justify-end">
             <a href="{{ $this->getUrlToTripBuilder }}">
-                <button class="px-6 py-3 rounded-md bg-blue-500 text-white hover:bg-blue-600">
+                <button class="px-6 py-3 rounded-md bg-blue-500 text-white hover:bg-blue-600 brand-bg-500 brand-text-contrast brand-hover-bg-600">
                     {{ trans('checkout::page.booking_confirmation.go_back_to_planner') }}
                 </button>
             </a>

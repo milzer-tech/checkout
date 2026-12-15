@@ -75,7 +75,7 @@
                     x-ref="travelInformationConfirmation"
                     wire:model="travelInformationConfirmed"
                     wire:change="toggleTravelInformationConfirmation($event.target.checked)"
-                    class="h-5 w-5 text-blue-600 border-gray-300 rounded">
+                    class="h-5 w-5 text-blue-600 brand-text-600 border-gray-300 rounded">
 
                 <span class="text-sm inline text-gray-600">
                     @if(filled($travelInformation?->checkboxText))
@@ -99,7 +99,7 @@
                 <button type="button"
                         x-on:click="if (!$refs.travelInformationConfirmation.checked) openSection = null"
                         wire:click="next"
-                        class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-md">
+                        class="bg-blue-500 hover:bg-blue-600 text-white brand-bg-500 brand-hover-bg-600 brand-text-contrast px-6 py-2 rounded-md">
                     {{ trans('checkout::page.trip_details.next') }}
                 </button>
             </div>

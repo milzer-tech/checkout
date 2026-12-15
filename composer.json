@@ -56,6 +56,11 @@
         "preferred-install": "dist",
         "allow-plugins": {
             "pestphp/pest-plugin": true
+        },
+        "audit": {
+            "ignore": {
+                "PKSA-1pqq-yj5w-1wd4": "GHSA-q8cp-xq93-r9jr: create_temporary_file() of php-standard-library is fixed in 6.4, which needs PHP 8.4, so Composer 2.9+ blocks every version for PHP 8.3. Neither this package nor its dependencies call create_temporary_file()."
+            }
         }
     },
     "scripts": {
