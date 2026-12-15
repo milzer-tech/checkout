@@ -20,12 +20,12 @@
                     @session('failedPromoCode') <span class="text-red-500 text-sm">{{ $value  }}</span> @endsession
 
                 </div>
-                <button type="submit" class="bg-white border brand-border-500 brand-text-500 brand-hover-bg-50 px-6 py-2 rounded-md"
+                <button type="submit" class="bg-white border border-blue-500 text-blue-500 hover:bg-blue-50 brand-border-500 brand-text-500 brand-hover-bg-50 px-6 py-2 rounded-md"
                         @if(!$isExpanded) disabled @endif>
                     <span class="inline-flex items-center gap-2">
                         <span>{{trans('checkout::page.trip_details.apply')}}</span>
 
-                        <svg wire:loading wire:target="save" class="animate-spin h-4 w-4 brand-text-500"
+                        <svg wire:loading wire:target="save" class="animate-spin h-4 w-4 text-blue-500 brand-text-500"
                              xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
                             <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/>
                             <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"/>
@@ -55,7 +55,7 @@
 
         <div class="flex justify-between items-center">
             @if(! $prices->promoCode?->code)
-                        <a href="#" wire:click.prevent="noPromoCode" class="brand-text-600 hover:underline font-medium">
+                        <a href="#" wire:click.prevent="noPromoCode" class="text-blue-600 brand-text-600 hover:underline font-medium">
                             {{trans('checkout::page.trip_details.have_no_promo_code')}}
                         </a>
             @else
@@ -63,7 +63,7 @@
             @endif
             <button type="button"
                     wire:click="next"
-                    class="brand-bg-500 brand-hover-bg-600 brand-text-contrast px-6 py-2 rounded-md">
+                    class="bg-blue-500 hover:bg-blue-600 text-white brand-bg-500 brand-hover-bg-600 brand-text-contrast px-6 py-2 rounded-md">
                 {{trans('checkout::page.trip_details.next')}}
             </button>
         </div>

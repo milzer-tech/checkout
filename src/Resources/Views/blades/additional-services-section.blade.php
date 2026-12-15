@@ -43,7 +43,7 @@
 
                         <label class="
                         @if(isset($items[$offer->offerId]) && $items[$offer->offerId] === $category->serviceCategoryRefId)
-                        border brand-border-500
+                        border border-blue-500 brand-border-500
                         @else
                         border border-gray-200
                         @endif
@@ -51,7 +51,7 @@
 
                             <div class="flex items-start gap-3">
                                 <input type="radio"
-                                       class="h-4 w-4 mt-1 brand-text-600"
+                                       class="h-4 w-4 mt-1 text-blue-600 brand-text-600"
                                        wire:key="offer-{{ $offer->offerId }}-{{ $category->serviceCategoryRefId }}"
                                        name="items.{{ $offer->offerId }}"
                                        wire:model="items.{{ $offer->offerId }}"
@@ -88,7 +88,7 @@
         <div class="flex justify-between items-center">
             <div></div>
             <button type="button" wire:click="next"
-                    class="brand-bg-500 brand-hover-bg-600 brand-text-contrast px-6 py-2 rounded-md">
+                    class="bg-blue-500 hover:bg-blue-600 text-white brand-bg-500 brand-hover-bg-600 brand-text-contrast px-6 py-2 rounded-md">
                 {{trans('checkout::page.trip_details.next')}}
             </button>
         </div>

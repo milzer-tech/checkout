@@ -30,7 +30,7 @@ return [
          * of the IBE's theme settings. The IBE is the base URL with "-ibe" added to its subdomain, so for
          * https://gowayb2c.tripbuilder.app the colour is read from
          * https://gowayb2c-ibe.tripbuilder.app/theming-service/v1/theme-settings and cached for an hour.
-         * When it is disabled, or the colour cannot be read, the checkout shows its default blue.
+         * When it is disabled, or the colour cannot be read, the checkout keeps its own colours.
          */
         'theme' => [
             'enabled' => (bool) env('CHECKOUT_NEZASA_THEME_ENABLED', false),

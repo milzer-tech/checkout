@@ -2,23 +2,7 @@
 
 use Nezasa\Checkout\Dtos\View\BrandPalette;
 
-it('has the blue the checkout showed before by default', function (): void {
-    expect(BrandPalette::default()->cssVariables())->toBe([
-        '--checkout-brand-50' => '#eff6ff',
-        '--checkout-brand-200' => '#bfdbfe',
-        '--checkout-brand-300' => '#93c5fd',
-        '--checkout-brand-500' => '#3b82f6',
-        '--checkout-brand-600' => '#2563eb',
-        '--checkout-brand-700' => '#1d4ed8',
-        '--checkout-brand-800' => '#1e40af',
-        '--checkout-brand-contrast' => '#ffffff',
-        '--checkout-brand-accent' => '#2681ff',
-        '--checkout-brand-accent-8' => '#2681ff14',
-        '--checkout-brand-accent-20' => '#2681ff33',
-    ]);
-});
-
-it('makes lighter and darker shades of the brand colour', function (): void {
+it('makes lighter and darker shades of the brand colour, and the accent from the colour itself', function (): void {
     expect(BrandPalette::fromColor('#2628DD')?->cssVariables())->toBe([
         '--checkout-brand-50' => '#eeeefc',
         '--checkout-brand-200' => '#bebff5',

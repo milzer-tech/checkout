@@ -17,16 +17,16 @@ beforeEach(function (): void {
     Config::set('checkout.nezasa.theme.enabled', true);
 });
 
-it('shows the default blue without asking the IBE when the theme is disabled', function (): void {
+it('has no brand colour and asks nothing when the theme is disabled', function (): void {
     Config::set('checkout.nezasa.theme.enabled', false);
     $mockClient = MockClient::global([GetThemeSettingsRequest::class => mockFixture('theme_settings_response')]);
 
-    expect(resolve(GetBrandPaletteAction::class)->run())->toEqual(BrandPalette::default());
+    expect(resolve(GetBrandPaletteAction::class)->run())->toBeNull();
 
     $mockClient->assertNothingSent();
 });
 
-it('shows the brand colour from the IBE of the TripBuilder', function (): void {
+it('reads the brand colour from the IBE of the TripBuilder', function (): void {
     $mockClient = MockClient::global([GetThemeSettingsRequest::class => mockFixture('theme_settings_response')]);
 
     expect(resolve(GetBrandPaletteAction::class)->run())->toEqual(BrandPalette::fromColor('#2628DD'));
@@ -62,10 +62,10 @@ it('asks the IBE of the other TripBuilder when the base URL changes', function (
         === 'https://rjholidays-ibe.tripbuilder.app/theming-service/v1/theme-settings');
 });
 
-it('shows the default blue when the IBE has no valid brand colour', function (MockResponse $response): void {
+it('has no brand colour when the IBE has no valid one', function (MockResponse $response): void {
     MockClient::global([GetThemeSettingsRequest::class => $response]);
 
-    expect(resolve(GetBrandPaletteAction::class)->run())->toEqual(BrandPalette::default());
+    expect(resolve(GetBrandPaletteAction::class)->run())->toBeNull();
 })->with([
     'login required' => fn (): MockResponse => MockResponse::make(['error' => 'Credentials required'], 401),
     'not found page' => fn (): MockResponse => MockResponse::make('<title>Page not found</title>', 404),
@@ -73,11 +73,11 @@ it('shows the default blue when the IBE has no valid brand colour', function (Mo
     'no hex colour' => fn (): MockResponse => MockResponse::make(['theme' => ['colors' => ['primary' => 'red']]]),
 ]);
 
-it('shows the default blue and reports it when the IBE cannot be read', function (MockResponse $response, string $exception): void {
+it('has no brand colour and reports it when the IBE cannot be read', function (MockResponse $response, string $exception): void {
     Exceptions::fake();
     MockClient::global([GetThemeSettingsRequest::class => $response]);
 
-    expect(resolve(GetBrandPaletteAction::class)->run())->toEqual(BrandPalette::default());
+    expect(resolve(GetBrandPaletteAction::class)->run())->toBeNull();
 
     Exceptions::assertReported($exception);
 })->with([
@@ -105,11 +105,11 @@ it('asks the IBE again 5 minutes after it had no brand colour', function (): voi
     $mockClient->assertSentCount(2);
 });
 
-it('shows the default blue without asking when the base URL has no subdomain', function (): void {
+it('has no brand colour and asks nothing when the base URL has no subdomain', function (): void {
     Config::set('checkout.nezasa.base_url', 'must_be_set_in_env');
     $mockClient = MockClient::global([GetThemeSettingsRequest::class => mockFixture('theme_settings_response')]);
 
-    expect(resolve(GetBrandPaletteAction::class)->run())->toEqual(BrandPalette::default());
+    expect(resolve(GetBrandPaletteAction::class)->run())->toBeNull();
 
     $mockClient->assertNothingSent();
 });

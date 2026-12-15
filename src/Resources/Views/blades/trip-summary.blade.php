@@ -7,7 +7,7 @@
             <h2 class="font-mulish font-bold text-[18px] leading-[28px] tracking-[0%] align-middle mb-2 dark:text-white">{{str($itinerary->title)->limit(40) }}</h2>
             <div class="flex justify-end">
                 <button
-                    class="brand-text-600 font-medium text-sm hover:underline focus:outline-none bg-transparent px-2 py-1 rounded transition flex items-center gap-1.5">
+                    class="text-blue-600 brand-text-600 font-medium text-sm hover:underline focus:outline-none bg-transparent px-2 py-1 rounded transition flex items-center gap-1.5">
                     <svg width="13" height="12" viewBox="0 0 13 12" fill="none" xmlns="http://www.w3.org/2000/svg"
                          class="w-4 h-4">
                         <path
@@ -99,7 +99,7 @@
     {{-- Booking details collapsible section --}}
     <div class="mb-5">
         <button wire:click="$toggle('isExpanded')"
-                class="brand-text-600 font-medium text-sm hover:underline focus:outline-none bg-transparent px-2 py-1 rounded transition flex items-center gap-1.5">
+                class="text-blue-600 brand-text-600 font-medium text-sm hover:underline focus:outline-none bg-transparent px-2 py-1 rounded transition flex items-center gap-1.5">
             <span>{{trans('checkout::page.trip_details.booking_details')}}</span>
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"
                  xmlns="http://www.w3.org/2000/svg">
@@ -138,7 +138,7 @@
                             @if($stay->availability?->isNone())
                                 <a href="{{$this->getUrlToReplaceComponent($stay)}}">
                                     <button
-                                        class="mt-4 mb-2 w-full border-[1.5px] brand-border-600 brand-text-600 font-medium text-lg py-3 rounded-md brand-hover-bg-50 transition-colors">
+                                        class="mt-4 mb-2 w-full border-[1.5px] border-blue-600 text-blue-600 brand-border-600 brand-text-600 font-medium text-lg py-3 rounded-md hover:bg-blue-50 brand-hover-bg-50 transition-colors">
                                         {{trans('checkout::page.trip_details.change_hotel')}}
                                     </button>
                                 </a>
@@ -172,7 +172,7 @@
                             @if($activity->availability?->isNone())
                                 <a href="{{$this->getUrlToReplaceComponent($activity)}}">
                                     <button
-                                        class="mt-4 w-full border-[1.5px] brand-border-600 brand-text-600 font-medium text-lg py-3 rounded-md brand-hover-bg-50 transition-colors">
+                                        class="mt-4 w-full border-[1.5px] border-blue-600 text-blue-600 brand-border-600 brand-text-600 font-medium text-lg py-3 rounded-md hover:bg-blue-50 brand-hover-bg-50 transition-colors">
                                         {{trans('checkout::page.trip_details.change_activity')}}
                                     </button>
                                 </a>
@@ -204,7 +204,7 @@
                                 @if($flight->availability?->isNone())
                                     <a href="{{$this->getUrlToReplaceComponent($flight)}}">
                                         <button
-                                            class="mt-4 w-full border-[1.5px] brand-border-600 brand-text-600 font-medium text-lg py-3 rounded-md brand-hover-bg-50 transition-colors">
+                                            class="mt-4 w-full border-[1.5px] border-blue-600 text-blue-600 brand-border-600 brand-text-600 font-medium text-lg py-3 rounded-md hover:bg-blue-50 brand-hover-bg-50 transition-colors">
                                             {{trans('checkout::page.trip_details.change_flight')}}
                                         </button>
                                     </a>
@@ -235,7 +235,7 @@
                                 @if($transfer->availability?->isNone())
                                     <a href="{{$this->getUrlToReplaceComponent($transfer)}}">
                                         <button
-                                            class="mt-4 w-full border-[1.5px] brand-border-600 brand-text-600 font-medium text-lg py-3 rounded-md brand-hover-bg-50 transition-colors">
+                                            class="mt-4 w-full border-[1.5px] border-blue-600 text-blue-600 brand-border-600 brand-text-600 font-medium text-lg py-3 rounded-md hover:bg-blue-50 brand-hover-bg-50 transition-colors">
                                             {{trans('checkout::page.trip_details.change_transfer')}}
                                         </button>
                                     </a>
@@ -269,7 +269,7 @@
                                 @if($rentalCar->availability?->isNone())
                                     <a href="{{$this->getUrlToReplaceComponent($rentalCar)}}">
                                         <button
-                                            class="mt-4 w-full border-[1.5px] brand-border-600 brand-text-600 font-medium text-lg py-3 rounded-md brand-hover-bg-50 transition-colors">
+                                            class="mt-4 w-full border-[1.5px] border-blue-600 text-blue-600 brand-border-600 brand-text-600 font-medium text-lg py-3 rounded-md hover:bg-blue-50 brand-hover-bg-50 transition-colors">
                                             {{trans('checkout::page.trip_details.change_rental_car')}}
                                         </button>
                                     </a>
@@ -300,7 +300,7 @@
                                 @if($item->availability?->isNone())
                                     <a href="{{$this->getUrlToReplaceComponent($item)}}">
                                         <button
-                                            class="mt-4 w-full border-[1.5px] brand-border-600 brand-text-600 font-medium text-lg py-3 rounded-md brand-hover-bg-50 transition-colors">
+                                            class="mt-4 w-full border-[1.5px] border-blue-600 text-blue-600 brand-border-600 brand-text-600 font-medium text-lg py-3 rounded-md hover:bg-blue-50 brand-hover-bg-50 transition-colors">
                                             {{trans('checkout::page.trip_details.change_upsell_item')}}
                                         </button>
                                     </a>
@@ -372,14 +372,14 @@
                 class="flex min-w-0 items-center gap-1 cursor-pointer"
                 wire:click="togglePriceBreakdown" {{-- you handle this in Livewire --}}
             >
-                <h3 class="font-semibold text-xl brand-text-600 break-words min-w-0">
+                <h3 class="font-semibold text-xl text-blue-600 brand-text-600 break-words min-w-0">
                     {{ trans('checkout::page.trip_details.total') }}
                     ({{ strtoupper($itinerary->price->totalPackagePrice->currency) }})
                 </h3>
 
                 @if($itinerary->price->externallyPaidCharges->externallyPaidCharges->isNotEmpty())
                     <svg
-                        class="w-4 h-3 brand-text-600 transition-transform duration-200 transform origin-center @if($showPriceBreakdown) rotate-180 @endif"
+                        class="w-4 h-3 text-blue-600 brand-text-600 transition-transform duration-200 transform origin-center @if($showPriceBreakdown) rotate-180 @endif"
                         fill="none"
                         stroke="currentColor"
                         viewBox="0 0 24 24"
@@ -396,7 +396,7 @@
         </span>
 
             {{-- loader --}}
-            <svg wire:loading class="animate-spin h-4 w-4 brand-text-500"
+            <svg wire:loading class="animate-spin h-4 w-4 text-blue-500 brand-text-500"
                  xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
                 <circle class="opacity-25" cx="12" cy="12" r="10"
                         stroke="currentColor" stroke-width="4"/>

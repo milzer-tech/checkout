@@ -24,7 +24,7 @@
 
                 <div class="flex justify-end">
                     <a href="{{ $this->getUrlToTripBuilder }}">
-                        <button class="px-6 py-3 rounded-md brand-bg-500 brand-text-contrast brand-hover-bg-600">
+                        <button class="px-6 py-3 rounded-md bg-blue-500 text-white hover:bg-blue-600 brand-bg-500 brand-text-contrast brand-hover-bg-600">
                             {{ trans('checkout::page.booking_confirmation.go_back_to_planner') }}
                         </button>
                     </a>

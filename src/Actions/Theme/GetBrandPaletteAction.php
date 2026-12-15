@@ -24,14 +24,14 @@ class GetBrandPaletteAction
     private const int FAILED_CACHE_SECONDS = 300;
 
     /**
-     * Get the palette of the TripBuilder's brand colour, or the default palette when the theme is
-     * disabled or its colour cannot be read.
+     * Get the palette of the TripBuilder's brand colour, or null when the theme is disabled or its colour
+     * cannot be read, so the checkout keeps its own colours.
      */
-    public function run(): BrandPalette
+    public function run(): ?BrandPalette
     {
         $color = $this->primaryColor();
 
-        return ($color === null ? null : BrandPalette::fromColor($color)) ?? BrandPalette::default();
+        return $color === null ? null : BrandPalette::fromColor($color);
     }
 
     /**

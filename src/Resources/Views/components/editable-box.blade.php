@@ -52,7 +52,7 @@
         </div>
         <div class="flex items-center gap-4">
             @if($showEdit && $state === 'valid')
-                <button @if($onEdit) wire:click.stop="{{ $onEdit }}" @endif class="brand-text-600 font-medium hover:underline focus:outline-none bg-transparent px-2 py-1 rounded transition">
+                <button @if($onEdit) wire:click.stop="{{ $onEdit }}" @endif class="text-blue-600 brand-text-600 font-medium hover:underline focus:outline-none bg-transparent px-2 py-1 rounded transition">
                     {{trans('checkout::page.trip_details.edit')}}
                 </button>
             @endif

@@ -64,7 +64,7 @@
         <div class="space-y-3
             [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:space-y-1
             [&_ol]:list-decimal [&_ol]:pl-5 [&_ol]:space-y-1
-            brand-links-600 [&_a]:underline brand-hover-links-800">
+            [&_a]:text-blue-600 brand-links-600 [&_a]:underline [&_a]:hover:text-blue-800 brand-hover-links-800">
             {!!  str($regulatoryInformation->paymentExplainer)->markdown() !!}
         </div>
 
@@ -85,18 +85,18 @@
                         >
 
                         <div class="flex h-16 items-center justify-between rounded-xl border bg-white px-4 shadow-sm
-                                border-gray-200 brand-hover-border-accent
-                                brand-peer-checked-border-accent peer-checked:ring-2 brand-peer-checked-ring-accent-20">
+                                border-gray-200 hover:border-[#2681FF] brand-hover-border-accent
+                                peer-checked:border-[#2681FF] peer-checked:ring-2 peer-checked:ring-[#2681FF]/20 brand-peer-checked-border-accent brand-peer-checked-ring-accent-20">
 
                             <div class="flex items-center gap-3">
 
                                 <!-- Custom radio (outer circle + inner white ring + blue center) -->
                                 <span class="relative flex h-6 w-6 items-center justify-center rounded-full border border-gray-400
-                                         brand-peer-checked-border-accent">
+                                         peer-checked:border-[#2681FF] brand-peer-checked-border-accent">
                                 <!-- inner white ring -->
                                 <span class="flex h-4 w-4 items-center justify-center rounded-full bg-white">
                                     <!-- blue center -->
-                                    <span class="dot h-2.5 w-2.5 rounded-full brand-bg-accent opacity-0"></span>
+                                    <span class="dot h-2.5 w-2.5 rounded-full bg-[#2681FF] brand-bg-accent opacity-0"></span>
                                 </span>
                             </span>
 
@@ -121,9 +121,9 @@
             <div class="space-y-3">
                 @if(filled($regulatoryInformation->onRequest->remarks))
                     <div class="text-sm leading-relaxed text-gray-600
-                        brand-links-600
+                        [&_a]:text-blue-600 brand-links-600
                         [&_a]:underline
-                        brand-links-hover-700">
+                        [&_a:hover]:text-blue-700 brand-links-hover-700">
                         {!! $regulatoryInformation->onRequest->remarks !!}
                     </div>
                 @endif
@@ -137,12 +137,12 @@
                             type="checkbox"
                             @checked($acceptedOnRequestTerms)
                             wire:change="toggleOnRequestTerms($event.target.checked)"
-                            class="h-5 w-5 brand-text-600 border-gray-300 rounded">
+                            class="h-5 w-5 text-blue-600 brand-text-600 border-gray-300 rounded">
 
                         <span class="text-sm inline text-gray-600
-                            brand-links-600
+                            [&_a]:text-blue-600 brand-links-600
                             [&_a]:underline
-                            brand-links-hover-700">
+                            [&_a:hover]:text-blue-700 brand-links-hover-700">
                             {!! $regulatoryInformation->onRequest->confirmationText !!}
                         </span>
                     </label>
